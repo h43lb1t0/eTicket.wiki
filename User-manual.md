@@ -6,7 +6,7 @@ Press on "My Events" => "Meine Events"
 
 ![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/1.png?token=APQ3D62VTXLLPQIZGMEQ5ITAQ2G7W)
 
-bla
+Now press "Neues Event erstellen"
 
 ![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/2.png?token=APQ3D64DRSOOEOJYKERVHGLAQ2GSO)
 
