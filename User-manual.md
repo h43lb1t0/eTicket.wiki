@@ -18,3 +18,7 @@ Now you have to set this like in the image
 
 ![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/4.png?token=APQ3D66MZJM4AQCZKMH6NADAQ2HL2)
 
+Enter the date and time of the event in the form dd.mm.yyyy hh:mm
+
+![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/5.png?token=APQ3D62DNP76TN4TLQXXFSDAQ2HQK)
+
