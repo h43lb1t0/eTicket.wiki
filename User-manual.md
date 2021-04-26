@@ -3,3 +3,23 @@
 
 Before anything else happens, an account must be created with the ticket provider [eveeno](https://eveeno.com).
  After you have registered, you need to set up your event. Follow my instructions here => [How to setup Eveeno](Setup-Eveeno)
+
+### Step 2
+
+Open the folder where the Python code is located and open "[config.json](https://github.com/h43lb1t0/eTicket/blob/main/config.json)" with a text editor of your choice.
+
+`"Email" : "@gmail.com"` Here you have to enter your email address to which the tickets from Eveeno should be sent. you have to use an email account with an empty inbox. The best is to use a gmail account. (others have not been tested yet)
+
+`"event" : "event",` replace the second "event" with the name of your event.
+
+`"eventNo" : "1234",` here you enter the number you copied from the URL earlier.
+
+`"ammount" : 100,` set the ammount of Tickets you want to order
+
+`"minRan" : 10,`
+`"maxRan" : 300,` don't change these two unless you read the technical wiki
+
+`"cordsY" : 670,`
+`"cordsX" : 310,` Here you determine the coordinates at which the QR code will be placed on the ticket. The X-axis runs from left to right and the Y-axis from bottom to top. To find out the exact coordinates it is best to experiment a bit. It is best to set the number of ticks to be ordered to 1.
+
+`"template" : "template.pdf"` To use your own ticket design create a pdf file with your own name and enter it here, or call it "template.pdf".
