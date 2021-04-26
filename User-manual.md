@@ -33,3 +33,10 @@ After that you have to select "Seite Buchnung"
 select "Felder bearbeiten"
 
 ![](https://github.com/h43lb1t0/eTicketWiki/blob/main/8.png)
+
+Here you can now see all the fields from the regestration mask with these editing symbols.
+
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/9.png)
+Select the editing symbols and press delet, the symbol with the trash bin, if possible.
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/10.png)
+press "Ok" to save. repeat this for all fields.
