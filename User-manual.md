@@ -28,5 +28,8 @@ Now Save everthing by pressing "Speichern"
 
 After that you have to select "Seite Buchnung"
 
-
 ![](https://github.com/h43lb1t0/eTicketWiki/blob/main/7.png)
+
+select "Felder bearbeiten"
+
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/8.png)
