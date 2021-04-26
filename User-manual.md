@@ -29,7 +29,9 @@ Open the folder where the Python code is located and open "[config.json](https:/
 If you don't have Python installed on your system yet, you can find instructions [here](https://realpython.com/installing-python/). It is best to use version 3.8.5, but at least 3.5. Under certain circumstances, 3.9.X may cause problems.
 Now open a terminal (cmd at Windows) and type `pip3 install -r requirements.txt` to install all the necessary libraries.
 
-### Step 4
+# Run
 
 You are ready to run the program by typing `python3 main.py` into the terminal.
 The terminal will tell you everything else you need to know.
+
+# How to validate tickets
