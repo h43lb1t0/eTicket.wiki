@@ -23,3 +23,13 @@ Open the folder where the Python code is located and open "[config.json](https:/
 `"cordsX" : 310,` Here you determine the coordinates at which the QR code will be placed on the ticket. The X-axis runs from left to right and the Y-axis from bottom to top. To find out the exact coordinates it is best to experiment a bit. It is best to set the number of ticks to be ordered to 1.
 
 `"template" : "template.pdf"` To use your own ticket design create a pdf file with your own name and enter it here, or call it "template.pdf".
+
+### Step 3
+
+If you don't have Python installed on your system yet, you can find instructions [here](https://realpython.com/installing-python/). It is best to use version 3.8.5, but at least 3.5. Under certain circumstances, 3.9.X may cause problems.
+Now open a terminal (cmd at Windows) and type `pip3 install -r requirements.txt` to install all the necessary libraries.
+
+### Step 4
+
+You are ready to run the program by typing `python3 main.py` into the terminal.
+The terminal will tell you everything else you need to know.
