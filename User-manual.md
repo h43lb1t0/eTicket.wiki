@@ -40,3 +40,9 @@ Here you can now see all the fields from the regestration mask with these editin
 Select the editing symbols and press delet, the symbol with the trash bin, if possible.
 ![](https://github.com/h43lb1t0/eTicketWiki/blob/main/10.png)
 press "Ok" to save. repeat this for all fields.
+Some fields could not be deleted. These can be identified by the Star they have.
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/11.png)
+For these fields you must first click on the button with the star symbol, then on the symbol with the eye and finally click on "Ok" to save.
+It is important that the field "E-mail" is not changed.
+To save the new form, click on "Speichern".
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/12.png)
