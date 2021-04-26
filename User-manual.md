@@ -10,3 +10,11 @@ Now press "Neues Event erstellen"
 
 ![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/2.png?token=APQ3D64DRSOOEOJYKERVHGLAQ2GSO)
 
+Here you have to enter the name of your event
+
+![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/3.png?token=APQ3D64A6DZKKUWHIELJERDAQ2HIE)
+
+Now you have to set this like in the image
+
+![](https://raw.githubusercontent.com/h43lb1t0/eTicketWiki/main/4.png?token=APQ3D66MZJM4AQCZKMH6NADAQ2HL2)
+
