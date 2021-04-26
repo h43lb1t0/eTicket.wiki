@@ -43,3 +43,22 @@ For these fields you must first click on the button with the star symbol, then o
 It is important that the field "E-mail" is not changed.
 To save the new form, click on "Speichern".
 ![](https://github.com/h43lb1t0/eTicketWiki/blob/main/12.png)
+
+Press "Zurück"
+
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/13.png)
+
+scroll to the bottom of the page and select "Veröffentlichung".
+
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/14.png)
+
+now select the option like in the picture and press "Speichern"
+
+![](https://github.com/h43lb1t0/eTicketWiki/blob/main/15.png)
+
+You have now successfully set up Eveeno. Now just note the numbers in the URL at the very end.
+
+[Back to Setup](Setup)
+
+
+
