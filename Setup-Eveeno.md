@@ -58,7 +58,7 @@ now select the option like in the picture and press "Speichern"
 
 You have now successfully set up Eveeno. Now just note the numbers in the URL at the very end.
 
-[Back to Setup](Setup)
+[Back to Setup](User-manual)
 
 
 
