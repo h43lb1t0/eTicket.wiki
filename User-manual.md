@@ -37,3 +37,5 @@ The terminal will tell you everything else you need to know.
 # How to validate tickets
 
 The people who validate the tickets need a qr code scanner app on their smartphone. Preferably one that supports the automatic closing of websites. It is important to log in to Eveeno.com in the browser on the smartphone.
+
+Once you have scanned the QR code, a website will open where you will see a big green button. It says "Entwerten" on it. If you can't see this, you are not logged in.
