@@ -35,3 +35,5 @@ You are ready to run the program by typing `python3 main.py` into the terminal.
 The terminal will tell you everything else you need to know.
 
 # How to validate tickets
+
+The people who validate the tickets need a qr code scanner app on their smartphone. Preferably one that supports the automatic closing of websites. It is important to log in to Eveeno.com in the browser on the smartphone.
